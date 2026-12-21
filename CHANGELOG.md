@@ -3,10 +3,6 @@
 ## 3.0.0 / 2026-12-21
 
 * [Changed] Migrate Cloud Controller client to CF API v3. The nozzle no longer calls CF API v2 and needs a foundation that serves CF API v3. See [#157](https://github.com/DataDog/datadog-firehose-nozzle/pull/157).
-* [Security] Bump google.golang.org/grpc to v1.83.2. See [#155](https://github.com/DataDog/datadog-firehose-nozzle/pull/155).
-* [Security] Bump github.com/gorilla/websocket to v1.5.3. See [#153](https://github.com/DataDog/datadog-firehose-nozzle/pull/153).
-* [Security] Bump golang.org/x/text and google.golang.org/grpc. See [#152](https://github.com/DataDog/datadog-firehose-nozzle/pull/152).
-* [Security] Bump google.golang.org/grpc to v1.81.0. See [#150](https://github.com/DataDog/datadog-firehose-nozzle/pull/150).
 
 ## 2.10.0 / 2026-04-30
 
