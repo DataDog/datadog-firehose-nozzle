@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.0.0 / 2026-12-21
+
+* [Changed] Migrate Cloud Controller client to CF API v3. CF API v2 is no longer supported. See [#157](https://github.com/DataDog/datadog-firehose-nozzle/pull/157).
+
 ## 2.10.0 / 2026-04-30
 
 * [Added] Add BOSH tags and hostname generation for CloudPrem logs. See [#131](https://github.com/DataDog/datadog-firehose-nozzle/pull/131).
